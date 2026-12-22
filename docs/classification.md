@@ -10,7 +10,7 @@
 > geometric hypothesis remains. `lake build TauCeti.Topology.Retraction.FinalAssembly`
 > completes (17884 jobs); `#print axioms` reports only `propext`, `Classical.choice`,
 > `Quot.sound`. The compact case is proved separately and unconditionally by
-> `CompactUniformization.compact_diffeomorphism_onePoint`.
+> `CompactUniformization.compact_diffeomorph_onePoint`.
 >
 > The direct-cut pipeline replacing the old `RayProductNeighborhood` route is:
 > - multibranch cover and stage-dependent assembly:
@@ -65,7 +65,7 @@ theorem SurfaceUniformization.classification
 
 ### Compact case (unconditional)
 
-`CompactUniformization.compact_diffeomorphism_onePoint` proves
+`CompactUniformization.compact_diffeomorph_onePoint` proves
 `X ≃ₘ^ω OnePoint ℂ` for compact simply connected Riemann surfaces, via the analytic
 genus / de Rham dimension route (Route A) plus `Diffeomorph.ofAnalytic` and
 `Shrink`/universe lifting.
@@ -181,3 +181,4 @@ the exact missing signatures and the full theorem chain.
 
 See also `docs/proof-progress.md` (automated evidence table) and
 `docs/proof-tree-live.html` (live dependency diagram).
+

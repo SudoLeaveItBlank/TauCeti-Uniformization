@@ -25,7 +25,7 @@ theorem SurfaceUniformization.classification
 
 No `hbank`, `hcont`, `NormalSpace`, `harc`, or other geometric hypothesis
 remains. The compact case is proved separately by
-`CompactUniformization.compact_diffeomorphism_onePoint`.
+`CompactUniformization.compact_diffeomorph_onePoint`.
 
 ## Verification evidence
 
@@ -76,4 +76,5 @@ for context.
 ## Credits
 
 See [CONTRIBUTORS.md](CONTRIBUTORS.md): SudoLeaveItBlank (direction/review) and DeepSeek (AI coding agent: proof development, direct-cut construction, verification, documentation).
+
 
