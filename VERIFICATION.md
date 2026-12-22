@@ -72,3 +72,8 @@ This is a snapshot repository for priority/reservation, not an upstream pull
 request. `docs/classification.md`, `docs/proof-progress.md`, and
 `docs/reflection-and-commitments.md` are copied from the working documentation
 for context.
+
+## Credits
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md): SudoLeaveItBlank (direction/review) and DeepSeek (AI coding agent: proof development, direct-cut construction, verification, documentation).
+
